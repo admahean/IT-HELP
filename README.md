@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IT Helpdesk Assistant (MERN + RAG AI)
 
 A full-stack **IT Helpdesk Assistant** built with **MongoDB, Express.js, React, Node.js**, JWT authentication, role-based access control, in-app notifications, and **Retrieval-Augmented Generation (RAG)** AI troubleshooting.
@@ -239,3 +240,6 @@ npm run build
 2. Set environment variable:
    - `VITE_API_URL=https://your-backend-service.onrender.com/api`
 3. Update `CLIENT_URL` on the backend to match your deployed frontend URL so CORS allows requests.
+=======
+# IT-HELP
+>>>>>>> 35bd4b74eed51630e91dd8e5aef1dc2b74405e6e
